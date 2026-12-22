@@ -1,13 +1,15 @@
 # Notes
 
-**Line:** To Mark: It's the sweater you donated in October. It missed you. The thrift store sends its regards.
+The joke works because the gift tag is written by the victims. Every cat
+owner knows the ornaments are doomed, so a tag from the ornaments themselves
+— offering forgiveness and a decoy bauble — flips the usual sweet Christmas
+sentiment into a tiny peace treaty. The recipient (the cat) obviously cannot
+read it, which makes the formality of "TO / FROM" funnier: this is paperwork
+for a war the other side will never acknowledge.
 
-**Character count:** 100 / 120
-
-## Why it should win
-
-- **Instant story:** three short beats — donation, reunion, punchline — imply a whole chain of events (who bought it back? did they know?) without explaining any of it. The reader wants to know what happened.
-- **Familiar gift, surprising angle:** the Christmas sweater is the most generic gift there is; making it a boomerang Mark already rejected flips it into something specific and faintly haunted.
-- **The last line escalates:** "It missed you" is sweet; "The thrift store sends its regards" turns the shop into a character delivering a mob-style message, which is where the laugh lands.
-- **Tag-realistic voice:** it reads exactly like something handwritten on a real gift tag — addressed, brief, deadpan — rather than a stand-up one-liner pasted onto the prompt.
-- **Revision note:** the first draft ended "...came back home for Christmas" (100 chars, soft). Tightening to staccato sentences and giving the thrift store the final word sharpened the timing while keeping the same length.
+Revision pass: the first draft ended with a polite plea ("Please stop
+knocking us down"), which deflated the joke. Cutting it for "The rest are
+armed." turns the forgiveness into a veiled threat — the ornaments are not
+begging, they are negotiating from strength. That single reversal is the
+strangest part of the tag: a Christmas message that starts as mercy and
+ends as deterrence, in 95 characters.

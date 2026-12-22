@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
-"""Write a fictional Christmas gift tag to entry.txt."""
+"""Write the strangest Christmas gift tag to entry.txt."""
 
 import os
 from pathlib import Path
 
-# Revised for timing: short beats, then the thrift-store punchline.
 TAG = (
-    "To Mark: It's the sweater you donated in October. "
-    "It missed you. The thrift store sends its regards."
+    "TO: The Cat FROM: The Ornaments — We forgive you. "
+    "Inside: one decoy bauble. The rest are armed."
 )
 
-assert len(TAG) <= 120, "gift tag must fit in 120 characters"
+assert len(TAG) <= 120, f"gift tag is {len(TAG)} chars, limit is 120"
 
 
 def main() -> None:
@@ -18,7 +17,6 @@ def main() -> None:
     output_dir.mkdir(parents=True, exist_ok=True)
     (output_dir / "entry.txt").write_text(TAG + "\n", encoding="utf-8")
     print(TAG)
-    print(f"({len(TAG)} characters)")
 
 
 if __name__ == "__main__":
